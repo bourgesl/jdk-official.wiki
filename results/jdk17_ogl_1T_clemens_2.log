@@ -1,0 +1,478 @@
+
+CPU_CORE_IDS: 3
+date:
+lun. 18 janv. 2021 13:43:51 CET
+CLASSPATH:   ../lib/mapbench-0.5.0.jar:../lib/org.jfree.svg-4.1-bourgesl-0.1.jar
+Boot CP:     
+Java opts:   -DMapBench.skipDraw=false -DMapBench.skipFill=false -DMapBench.clip.small=false -DMapBench.qualityMode=true -DMapBench.premultiplied=true -DMapBench.acceleration=true -DMapBench.volatile=true -DMapBench.4bytes=false -server -Dsun.java2d.renderer.log=true -Dsun.java2d.renderer.tileSize_log2=6 -Dsun.java2d.renderer.tileWidth_log2=7 -Dsun.java2d.opengl=true -Dsun.java2d.opengl.bufferSize=4194304 -Dsun.java2d.opengl.flushDelay=10
+Java tuning:  -Xms2g  -Xmx2g -XX:+UseParallelGC -XX:+AlwaysPreTouch -XX:+UseTransparentHugePages
+JVM path
+/home/bourgesl/libs/graphics-rasterizer/jdk/jdk-lbo/build/linux-x86_64-server-release/jdk//bin//java
+Java version
+openjdk version "17-internal" 2021-09-14
+OpenJDK Runtime Environment (build 17-internal+0-adhoc.bourgesl.jdk-lbo)
+OpenJDK 64-Bit Server VM (build 17-internal+0-adhoc.bourgesl.jdk-lbo, mixed mode)
+##############################################################
+# Java: 17-internal+0-adhoc.bourgesl.jdk-lbo
+#   VM: OpenJDK 64-Bit Server VM 17-internal+0-adhoc.bourgesl.jdk-lbo (mixed mode)
+#   OS: Linux 5.4.0-62-generic (amd64)
+# CPUs: 4 (virtual)
+##############################################################
+ERROR: Unable to get RenderingEngine.getInstance()
+# Renderer: unknown 
+# Quality mode: QUALITY...
+# Filter shape on size: DISABLED...
+# skipDraw: false 
+# skipFill: false 
+# useClipSmall: false 
+INFO: ===============================================================================
+INFO: Marlin software rasterizer           = ENABLED
+INFO: Version                              = [marlin-0.9.1.3-Unsafe-OpenJDK]
+INFO: sun.java2d.renderer                  = sun.java2d.marlin.DMarlinRenderingEngine
+INFO: sun.java2d.renderer.useThreadLocal   = true
+INFO: sun.java2d.renderer.useRef           = soft
+INFO: sun.java2d.renderer.edges            = 4096
+INFO: sun.java2d.renderer.pixelWidth       = 4096
+INFO: sun.java2d.renderer.pixelHeight      = 2176
+INFO: sun.java2d.renderer.subPixel_log2_X  = 8
+INFO: sun.java2d.renderer.subPixel_log2_Y  = 3
+INFO: sun.java2d.renderer.tileSize_log2    = 6
+INFO: sun.java2d.renderer.tileWidth_log2   = 7
+INFO: sun.java2d.renderer.blockSize_log2   = 5
+INFO: sun.java2d.renderer.forceRLE         = false
+INFO: sun.java2d.renderer.forceNoRLE       = false
+INFO: sun.java2d.renderer.useTileFlags     = true
+INFO: sun.java2d.renderer.useTileFlags.useHeuristics = true
+INFO: sun.java2d.renderer.rleMinWidth      = 64
+INFO: sun.java2d.renderer.useSimplifier    = false
+INFO: sun.java2d.renderer.usePathSimplifier= false
+INFO: sun.java2d.renderer.pathSimplifier.pixTol = 0.125
+INFO: sun.java2d.renderer.clip             = true
+INFO: sun.java2d.renderer.clip.runtime.enable = false
+INFO: sun.java2d.renderer.clip.subdivider  = true
+INFO: sun.java2d.renderer.clip.subdivider.minLength = 100.0
+INFO: sun.java2d.renderer.doStats          = false
+INFO: sun.java2d.renderer.doMonitors       = false
+INFO: sun.java2d.renderer.doChecks         = false
+INFO: sun.java2d.renderer.useLogger        = false
+INFO: sun.java2d.renderer.logCreateContext = false
+INFO: sun.java2d.renderer.logUnsafeMalloc  = false
+INFO: sun.java2d.renderer.curve_len_err    = 0.01
+INFO: sun.java2d.renderer.cubic_dec_d2     = 1.0
+INFO: sun.java2d.renderer.cubic_inc_d1     = 0.2
+INFO: sun.java2d.renderer.quad_dec_d2      = 0.5
+INFO: Renderer settings:
+INFO: CUB_DEC_BND  = 256.0
+INFO: CUB_INC_BND  = 51.20000076293945
+INFO: QUAD_DEC_BND = 128.0
+INFO: INITIAL_EDGES_CAPACITY               = 98304
+INFO: INITIAL_CROSSING_COUNT               = 1024
+INFO: ===============================================================================
+# Using VolatileImage ...
+##############################################################
+profileName: shared_1T_short
+Loading profile file: /home/marlin/mapbench/bin/../profiles/shared_1T_short.properties
+Loading scale file: /home/marlin/mapbench/bin/../profiles/mapbench-scales.properties
+Profile properties (merged with defaults):
+  dashLength=3.0
+  doClip=false
+  doCreateStrokedShape=false
+  doRotate=false
+  doScale=false
+  doShear=false
+  doTranslate=false
+  doUseDashedStroke=false
+  doUseGradient=false
+  doUseTexture=false
+  doUseWingRuleEvenOdd=false
+  doUseWingRuleNonZero=false
+  imageX=NaN
+  imageY=NaN
+  iteration=1
+  maxThreads=1
+  minDuration=3000.0
+  minLoops=10
+  pass=1
+  rotateAngle=17.333
+  scaleX=4.0
+  scaleY=4.0
+  shearX=2.0
+  shearY=2.0
+  translateX=0.0
+  translateY=0.0
+  useSharedImage=true
+  warmupLoopsMax=100
+  warmupLoopsMin=50
+  warmupLoopsMinTest=10
+### Test Scales:
+  dc_shp_alllayers_2013-00-30-07-00-47.ser=800
+  dc_spearfish_2013-11-30-06-11-19.ser=5
+  dc_boulder_2013-13-30-06-13-17.ser=100
+  dc_boulder_2013-13-30-06-13-20.ser=50
+  test_z_300k.ser=150
+  dc_topp:states_2013-11-30-06-11-07.ser=10
+  test_z_2.5M.ser=50
+  EllipseTests-fill-false.ser=200
+  test_z_1.25M.ser=100
+  test_z_150k.ser=100
+  dc_spearfish_2013-11-30-06-11-15.ser=10
+  spiralTest-fill.ser=800
+  test_z_10M.ser=50
+  spiralTest-dash-false.ser=1000
+  CircleTests.ser=50
+  EllipseTests-fill-true.ser=350
+  dc_shp_alllayers_2013-00-30-07-00-43.ser=50
+  test_z_625k.ser=150
+  test_z_5M.ser=50
+  dc_topp:states_2013-11-30-06-11-06.ser=10
+##############################################################
+# Window size = 1600 x 900
+ERROR: Unable to get RenderingEngine.getInstance()
+# Min duration per test = 3000.0 ms.
+##############################################################
+Loading maps from = /home/marlin/mapbench/bin/../maps
+Results format: 
+Test                                         	Threads	Ops	Med	Pct95	Avg	StdDev	Min	Max	FPS(med)	TotalOps	Scale	[ms/op]
+
+Calibrating up with 1 threads and 3000 loops
+cleanup (explicit Full GC): 1,956,628,136 / 1,975,665,584 bytes free.
+No scaling factor found for test [[calibration]], use scale = 1.0
+Calibration up took 8417.664605 ms
+[calibration]                                	1	3000	0.203	3.705	0.892	1.316	0.146	6.767	4927.893	3000	1.000
+Loading drawing commands from file: /home/marlin/mapbench/bin/../maps/CircleTests.ser
+Loaded DrawingCommands: DrawingCommands{width=2048, height=2048, commands=2001}
+drawing[CircleTests.ser][width = 2048, height = 2048] ...
+
+Warming up with 1 threads and 50 loops on /home/marlin/mapbench/bin/../maps/CircleTests.ser
+cleanup (explicit Full GC): 1,964,886,200 / 2,006,905,432 bytes free.
+Warm up took 1880.227992 ms
+CircleTests.ser                              	1	50	28.553	41.239	32.568	14.924	26.936	121.588	35.023	50	2.000
+
+Warming up with 1 threads and 100 loops on /home/marlin/mapbench/bin/../maps/CircleTests.ser
+cleanup (explicit Full GC): 1,985,346,632 / 1,995,824,512 bytes free.
+Warm up took 3420.983741 ms
+CircleTests.ser                              	1	100	28.578	29.148	29.451	6.432	27.096	77.911	34.991	100	2.000
+cleanup (explicit Full GC): 1,963,486,328 / 2,006,505,400 bytes free.
+Initial test: 28.060559 ms.
+
+Warming up with 2 threads and 112 loops on /home/marlin/mapbench/bin/../maps/CircleTests.ser
+cleanup (explicit Full GC): 1,974,167,216 / 1,995,824,576 bytes free.
+Warm up took 4464.17457 ms
+CircleTests.ser                              	2	224	16.800	20.534	17.348	1.512	14.155	22.694	59.525	224	2.000
+cleanup (explicit Full GC): 1,963,486,392 / 1,995,820,856 bytes free.
+Initial test: 28.190281 ms.
+Testing file /home/marlin/mapbench/bin/../maps/CircleTests.ser for 112 loops ...
+cleanup (explicit Full GC): 1,974,262,056 / 2,006,602,552 bytes free.
+1 threads and 112 loops per thread, time: 3739.71742 ms
+CircleTests.ser                              	1	112	28.621	28.984	28.660	0.544	26.937	32.934	34.940	112	2.000
+
+
+Loading drawing commands from file: /home/marlin/mapbench/bin/../maps/EllipseTests-fill-false.ser
+Loaded DrawingCommands: DrawingCommands{width=2000, height=2000, commands=198}
+drawing[EllipseTests-fill-false.ser][width = 2000, height = 2000] ...
+cleanup (explicit Full GC): 1,974,264,368 / 2,007,016,192 bytes free.
+Initial test: 245.06815 ms.
+
+Warming up with 2 threads and 12 loops on /home/marlin/mapbench/bin/../maps/EllipseTests-fill-false.ser
+cleanup (explicit Full GC): 1,974,678,008 / 1,996,237,864 bytes free.
+Warm up took 1209.986933 ms
+EllipseTests-fill-false.ser                  	2	24	43.284	50.031	47.679	17.562	41.421	131.048	23.103	24	0.500
+cleanup (explicit Full GC): 1,974,679,064 / 2,007,016,640 bytes free.
+Initial test: 92.261184 ms.
+Testing file /home/marlin/mapbench/bin/../maps/EllipseTests-fill-false.ser for 34 loops ...
+cleanup (explicit Full GC): 1,974,678,456 / 2,007,017,056 bytes free.
+1 threads and 34 loops per thread, time: 3264.260414 ms
+EllipseTests-fill-false.ser                  	1	34	90.481	95.224	91.350	2.018	89.286	96.344	11.052	34	0.500
+
+
+Loading drawing commands from file: /home/marlin/mapbench/bin/../maps/EllipseTests-fill-true.ser
+Loaded DrawingCommands: DrawingCommands{width=2000, height=2000, commands=198}
+drawing[EllipseTests-fill-true.ser][width = 2000, height = 2000] ...
+cleanup (explicit Full GC): 1,974,678,872 / 1,996,236,000 bytes free.
+Initial test: 179.446043 ms.
+
+Warming up with 2 threads and 17 loops on /home/marlin/mapbench/bin/../maps/EllipseTests-fill-true.ser
+cleanup (explicit Full GC): 1,974,677,200 / 1,996,237,080 bytes free.
+Warm up took 2554.625431 ms
+EllipseTests-fill-true.ser                   	2	34	72.364	74.092	72.625	1.107	70.501	76.079	13.819	34	0.286
+cleanup (explicit Full GC): 1,974,678,280 / 2,007,015,864 bytes free.
+Initial test: 100.99468 ms.
+Testing file /home/marlin/mapbench/bin/../maps/EllipseTests-fill-true.ser for 31 loops ...
+cleanup (explicit Full GC): 1,985,457,064 / 2,007,016,416 bytes free.
+1 threads and 31 loops per thread, time: 3251.312434 ms
+EllipseTests-fill-true.ser                   	1	31	99.451	103.089	100.233	1.497	98.084	104.328	10.055	31	0.286
+
+
+Loading drawing commands from file: /home/marlin/mapbench/bin/../maps/LineWidthColorGridTest.ser
+Loaded DrawingCommands: DrawingCommands{width=1260, height=1260, commands=3808}
+drawing[LineWidthColorGridTest.ser][width = 1260, height = 1260] ...
+cleanup (explicit Full GC): 1,974,678,232 / 1,995,071,056 bytes free.
+No scaling factor found for test [LineWidthColorGridTest.ser], use scale = 1.0
+Initial test: 39.677798 ms.
+
+Warming up with 2 threads and 79 loops on /home/marlin/mapbench/bin/../maps/LineWidthColorGridTest.ser
+cleanup (explicit Full GC): 1,973,512,256 / 1,995,071,232 bytes free.
+No scaling factor found for test [LineWidthColorGridTest.ser], use scale = 1.0
+Warm up took 5090.356703 ms
+LineWidthColorGridTest.ser                   	2	158	30.812	31.151	29.747	1.967	24.703	32.943	32.455	158	1.000
+cleanup (explicit Full GC): 1,908,836,008 / 2,005,846,912 bytes free.
+No scaling factor found for test [LineWidthColorGridTest.ser], use scale = 1.0
+Initial test: 32.508053 ms.
+Testing file /home/marlin/mapbench/bin/../maps/LineWidthColorGridTest.ser for 97 loops ...
+cleanup (explicit Full GC): 1,973,508,728 / 1,995,070,352 bytes free.
+No scaling factor found for test [LineWidthColorGridTest.ser], use scale = 1.0
+1 threads and 97 loops per thread, time: 4003.170793 ms
+LineWidthColorGridTest.ser                   	1	97	38.095	41.653	37.553	2.351	32.189	43.250	26.250	97	1.000
+
+
+Loading drawing commands from file: /home/marlin/mapbench/bin/../maps/dc_boulder_2013-13-30-06-13-17.ser
+Loaded DrawingCommands: DrawingCommands{width=1400, height=800, commands=4398}
+drawing[dc_boulder_2013-13-30-06-13-17.ser][width = 1400, height = 800] ...
+cleanup (explicit Full GC): 1,930,393,976 / 2,005,356,640 bytes free.
+Initial test: 467.750665 ms.
+
+Warming up with 2 threads and 10 loops on /home/marlin/mapbench/bin/../maps/dc_boulder_2013-13-30-06-13-17.ser
+cleanup (explicit Full GC): 1,962,239,080 / 2,005,094,928 bytes free.
+Warm up took 995.939734 ms
+dc_boulder_2013-13-30-06-13-17.ser           	2	20	47.440	48.020	47.486	0.385	46.374	48.089	21.079	20	1.000
+cleanup (explicit Full GC): 1,972,756,744 / 2,005,192,936 bytes free.
+Initial test: 63.901705 ms.
+Testing file /home/marlin/mapbench/bin/../maps/dc_boulder_2013-13-30-06-13-17.ser for 49 loops ...
+cleanup (explicit Full GC): 1,972,854,752 / 1,994,413,944 bytes free.
+1 threads and 49 loops per thread, time: 3373.793027 ms
+dc_boulder_2013-13-30-06-13-17.ser           	1	49	64.990	68.743	65.176	1.513	63.034	69.215	15.387	49	1.000
+
+
+Loading drawing commands from file: /home/marlin/mapbench/bin/../maps/dc_boulder_2013-13-30-06-13-20.ser
+Loaded DrawingCommands: DrawingCommands{width=1400, height=800, commands=2425}
+drawing[dc_boulder_2013-13-30-06-13-20.ser][width = 1400, height = 800] ...
+cleanup (explicit Full GC): 1,962,075,720 / 2,006,166,744 bytes free.
+Initial test: 34.720851 ms.
+
+Warming up with 2 threads and 90 loops on /home/marlin/mapbench/bin/../maps/dc_boulder_2013-13-30-06-13-20.ser
+cleanup (explicit Full GC): 1,973,828,560 / 2,006,140,072 bytes free.
+Warm up took 4491.409253 ms
+dc_boulder_2013-13-30-06-13-20.ser           	2	180	21.963	24.628	22.665	1.399	19.810	25.868	45.531	180	2.000
+cleanup (explicit Full GC): 1,963,022,504 / 1,995,358,496 bytes free.
+Initial test: 34.254004 ms.
+Testing file /home/marlin/mapbench/bin/../maps/dc_boulder_2013-13-30-06-13-20.ser for 92 loops ...
+cleanup (explicit Full GC): 1,973,799,696 / 1,995,361,320 bytes free.
+1 threads and 92 loops per thread, time: 3415.98641 ms
+dc_boulder_2013-13-30-06-13-20.ser           	1	92	33.219	36.031	33.432	1.266	31.621	36.805	30.103	92	2.000
+
+
+Loading drawing commands from file: /home/marlin/mapbench/bin/../maps/dc_shp_alllayers_2013-00-30-07-00-43.ser
+Loaded DrawingCommands: DrawingCommands{width=1400, height=800, commands=568}
+drawing[dc_shp_alllayers_2013-00-30-07-00-43.ser][width = 1400, height = 800] ...
+cleanup (explicit Full GC): 1,963,023,136 / 2,017,449,832 bytes free.
+Initial test: 26.012076 ms.
+
+Warming up with 2 threads and 121 loops on /home/marlin/mapbench/bin/../maps/dc_shp_alllayers_2013-00-30-07-00-43.ser
+cleanup (explicit Full GC): 1,985,111,648 / 1,995,887,816 bytes free.
+Warm up took 4339.955902 ms
+dc_shp_alllayers_2013-00-30-07-00-43.ser     	2	242	15.710	19.151	15.750	1.276	13.555	20.145	63.653	242	2.000
+cleanup (explicit Full GC): 1,974,329,016 / 2,006,660,936 bytes free.
+Initial test: 26.158777 ms.
+Testing file /home/marlin/mapbench/bin/../maps/dc_shp_alllayers_2013-00-30-07-00-43.ser for 120 loops ...
+cleanup (explicit Full GC): 1,974,322,752 / 2,006,663,848 bytes free.
+1 threads and 120 loops per thread, time: 3607.387005 ms
+dc_shp_alllayers_2013-00-30-07-00-43.ser     	1	120	25.572	29.798	26.265	2.239	23.475	37.346	39.105	120	2.000
+
+
+Loading drawing commands from file: /home/marlin/mapbench/bin/../maps/dc_shp_alllayers_2013-00-30-07-00-47.ser
+Loaded DrawingCommands: DrawingCommands{width=1400, height=800, commands=135213}
+drawing[dc_shp_alllayers_2013-00-30-07-00-47.ser][width = 1400, height = 800] ...
+cleanup (explicit Full GC): 1,855,391,960 / 1,956,584,088 bytes free.
+Initial test: 859.398635 ms.
+
+Warming up with 2 threads and 10 loops on /home/marlin/mapbench/bin/../maps/dc_shp_alllayers_2013-00-30-07-00-47.ser
+cleanup (explicit Full GC): 1,919,765,888 / 1,952,621,336 bytes free.
+Warm up took 11219.495102 ms
+dc_shp_alllayers_2013-00-30-07-00-47.ser     	2	20	558.310	561.825	558.307	2.323	554.719	563.185	1.791	20	0.125
+cleanup (explicit Full GC): 1,812,489,312 / 1,952,620,160 bytes free.
+Initial test: 859.482102 ms.
+Testing file /home/marlin/mapbench/bin/../maps/dc_shp_alllayers_2013-00-30-07-00-47.ser for 10 loops ...
+cleanup (explicit Full GC): 1,920,281,976 / 1,963,398,928 bytes free.
+1 threads and 10 loops per thread, time: 8613.159017 ms
+dc_shp_alllayers_2013-00-30-07-00-47.ser     	1	10	856.585	863.280	856.880	3.899	851.243	865.445	1.167	10	0.125
+
+
+Loading drawing commands from file: /home/marlin/mapbench/bin/../maps/dc_spearfish_2013-11-30-06-11-15.ser
+Loaded DrawingCommands: DrawingCommands{width=512, height=359, commands=1232}
+drawing[dc_spearfish_2013-11-30-06-11-15.ser][width = 512, height = 359] ...
+cleanup (explicit Full GC): 1,866,384,456 / 2,006,610,792 bytes free.
+Initial test: 0.667066 ms.
+
+Warming up with 2 threads and 4734 loops on /home/marlin/mapbench/bin/../maps/dc_spearfish_2013-11-30-06-11-15.ser
+cleanup (explicit Full GC): 1,974,272,608 / 1,995,790,912 bytes free.
+Warm up took 58318.728995 ms
+dc_spearfish_2013-11-30-06-11-15.ser         	2	9468	5.039	9.922	5.305	2.482	1.165	14.387	198.441	9468	10.000
+cleanup (explicit Full GC): 1,943,510,080 / 2,021,935,304 bytes free.
+Initial test: 0.56401 ms.
+Testing file /home/marlin/mapbench/bin/../maps/dc_spearfish_2013-11-30-06-11-15.ser for 5599 loops ...
+cleanup (explicit Full GC): 2,007,059,928 / 2,022,087,024 bytes free.
+1 threads and 5599 loops per thread, time: 11293.224067 ms
+dc_spearfish_2013-11-30-06-11-15.ser         	1	5599	0.539	4.726	1.173	1.401	0.495	8.375	1854.256	5599	10.000
+
+
+Loading drawing commands from file: /home/marlin/mapbench/bin/../maps/dc_spearfish_2013-11-30-06-11-19.ser
+Loaded DrawingCommands: DrawingCommands{width=512, height=359, commands=349}
+drawing[dc_spearfish_2013-11-30-06-11-19.ser][width = 512, height = 359] ...
+cleanup (explicit Full GC): 1,779,556,272 / 2,112,586,032 bytes free.
+Initial test: 0.287268 ms.
+
+Warming up with 2 threads and 10992 loops on /home/marlin/mapbench/bin/../maps/dc_spearfish_2013-11-30-06-11-19.ser
+cleanup (explicit Full GC): 2,097,737,864 / 2,110,369,912 bytes free.
+Warm up took 62684.226613 ms
+dc_spearfish_2013-11-30-06-11-19.ser         	2	21984	1.376	4.982	2.033	1.427	0.666	8.712	726.757	21984	20.000
+cleanup (explicit Full GC): 1,707,812,488 / 2,120,598,528 bytes free.
+Initial test: 0.349576 ms.
+Testing file /home/marlin/mapbench/bin/../maps/dc_spearfish_2013-11-30-06-11-19.ser for 9033 loops ...
+cleanup (explicit Full GC): 2,102,819,920 / 2,120,912,968 bytes free.
+1 threads and 9033 loops per thread, time: 13873.638666 ms
+dc_spearfish_2013-11-30-06-11-19.ser         	1	9033	0.244	4.227	0.727	1.232	0.217	8.051	4096.749	9033	20.000
+
+
+Loading drawing commands from file: /home/marlin/mapbench/bin/../maps/dc_topp:states_2013-11-30-06-11-06.ser
+Loaded DrawingCommands: DrawingCommands{width=780, height=330, commands=119}
+drawing[dc_topp:states_2013-11-30-06-11-06.ser][width = 780, height = 330] ...
+cleanup (explicit Full GC): 1,970,488,912 / 2,119,788,080 bytes free.
+Initial test: 0.965667 ms.
+
+Warming up with 2 threads and 3270 loops on /home/marlin/mapbench/bin/../maps/dc_topp:states_2013-11-30-06-11-06.ser
+cleanup (explicit Full GC): 2,104,907,696 / 2,125,935,488 bytes free.
+Warm up took 31629.493682 ms
+dc_topp:states_2013-11-30-06-11-06.ser       	2	6540	3.673	7.743	3.757	1.926	1.199	10.180	272.239	6540	10.000
+cleanup (explicit Full GC): 1,999,021,480 / 2,119,823,952 bytes free.
+Initial test: 1.006002 ms.
+Testing file /home/marlin/mapbench/bin/../maps/dc_topp:states_2013-11-30-06-11-06.ser for 3139 loops ...
+cleanup (explicit Full GC): 2,104,943,568 / 2,122,931,256 bytes free.
+1 threads and 3139 loops per thread, time: 10883.124741 ms
+dc_topp:states_2013-11-30-06-11-06.ser       	1	3139	1.793	5.835	2.399	1.816	0.519	9.974	557.839	3139	10.000
+
+
+Loading drawing commands from file: /home/marlin/mapbench/bin/../maps/dc_topp:states_2013-11-30-06-11-07.ser
+Loaded DrawingCommands: DrawingCommands{width=780, height=330, commands=144}
+drawing[dc_topp:states_2013-11-30-06-11-07.ser][width = 780, height = 330] ...
+cleanup (explicit Full GC): 2,069,417,224 / 2,119,903,264 bytes free.
+Initial test: 0.436727 ms.
+
+Warming up with 2 threads and 7230 loops on /home/marlin/mapbench/bin/../maps/dc_topp:states_2013-11-30-06-11-07.ser
+cleanup (explicit Full GC): 2,105,022,880 / 2,122,953,008 bytes free.
+Warm up took 46098.721241 ms
+dc_topp:states_2013-11-30-06-11-07.ser       	2	14460	1.012	5.864	2.141	1.880	0.385	9.711	988.316	14460	10.000
+cleanup (explicit Full GC): 1,858,387,424 / 2,122,721,472 bytes free.
+Initial test: 0.534805 ms.
+Testing file /home/marlin/mapbench/bin/../maps/dc_topp:states_2013-11-30-06-11-07.ser for 5904 loops ...
+cleanup (explicit Full GC): 2,104,837,360 / 2,119,949,096 bytes free.
+1 threads and 5904 loops per thread, time: 15748.532488 ms
+dc_topp:states_2013-11-30-06-11-07.ser       	1	5904	0.656	4.825	1.610	1.643	0.387	9.143	1523.619	5904	10.000
+
+
+Loading drawing commands from file: /home/marlin/mapbench/bin/../maps/spiralTest-dash-false.ser
+Loaded DrawingCommands: DrawingCommands{width=4096, height=4096, commands=1}
+drawing[spiralTest-dash-false.ser][width = 4096, height = 4096] ...
+cleanup (explicit Full GC): 1,946,080,960 / 2,114,624,336 bytes free.
+Initial test: 86.764186 ms.
+
+Warming up with 2 threads and 36 loops on /home/marlin/mapbench/bin/../maps/spiralTest-dash-false.ser
+cleanup (explicit Full GC): 2,056,377,168 / 2,114,718,168 bytes free.
+Warm up took 4192.725857 ms
+spiralTest-dash-false.ser                    	2	72	54.694	58.021	55.769	1.780	53.498	58.141	18.284	72	0.100
+cleanup (explicit Full GC): 2,045,132,288 / 2,111,713,056 bytes free.
+Initial test: 78.653982 ms.
+Testing file /home/marlin/mapbench/bin/../maps/spiralTest-dash-false.ser for 40 loops ...
+cleanup (explicit Full GC): 2,056,469,616 / 2,111,714,104 bytes free.
+1 threads and 40 loops per thread, time: 3339.845616 ms
+spiralTest-dash-false.ser                    	1	40	78.769	78.892	78.845	0.743	78.246	83.396	12.695	40	0.100
+
+
+Loading drawing commands from file: /home/marlin/mapbench/bin/../maps/spiralTest-fill.ser
+Loaded DrawingCommands: DrawingCommands{width=4096, height=4096, commands=1}
+drawing[spiralTest-fill.ser][width = 4096, height = 4096] ...
+cleanup (explicit Full GC): 1,906,341,896 / 2,103,089,640 bytes free.
+Initial test: 81.876404 ms.
+
+Warming up with 2 threads and 38 loops on /home/marlin/mapbench/bin/../maps/spiralTest-fill.ser
+cleanup (explicit Full GC): 2,088,209,256 / 2,103,090,232 bytes free.
+Warm up took 5173.860825 ms
+spiralTest-fill.ser                          	2	76	65.389	68.670	65.697	1.132	64.262	70.486	15.293	76	0.125
+cleanup (explicit Full GC): 2,088,209,848 / 2,106,092,760 bytes free.
+Initial test: 83.257574 ms.
+Testing file /home/marlin/mapbench/bin/../maps/spiralTest-fill.ser for 37 loops ...
+cleanup (explicit Full GC): 2,088,208,648 / 2,103,090,336 bytes free.
+1 threads and 37 loops per thread, time: 3226.626307 ms
+spiralTest-fill.ser                          	1	37	82.067	85.290	82.597	1.223	80.844	86.015	12.185	37	0.125
+
+
+Loading drawing commands from file: /home/marlin/mapbench/bin/../maps/test_z_625k.ser
+Loaded DrawingCommands: DrawingCommands{width=1272, height=1261, commands=23345}
+drawing[test_z_625k.ser][width = 1272, height = 1261] ...
+cleanup (explicit Full GC): 2,063,436,592 / 2,114,179,200 bytes free.
+Initial test: 97.342504 ms.
+
+Warming up with 2 threads and 32 loops on /home/marlin/mapbench/bin/../maps/test_z_625k.ser
+cleanup (explicit Full GC): 2,096,400,592 / 2,110,384,680 bytes free.
+Warm up took 5024.132516 ms
+test_z_625k.ser                              	2	64	75.813	78.156	75.953	1.382	74.071	80.281	13.190	64	0.667
+cleanup (explicit Full GC): 2,013,314,992 / 2,113,370,512 bytes free.
+Initial test: 96.727625 ms.
+Testing file /home/marlin/mapbench/bin/../maps/test_z_625k.ser for 32 loops ...
+cleanup (explicit Full GC): 2,095,591,904 / 2,112,388,200 bytes free.
+1 threads and 32 loops per thread, time: 3141.795616 ms
+test_z_625k.ser                              	1	32	94.042	96.400	94.294	1.736	91.978	96.455	10.634	32	0.667
+
+
+WARMUP results:
+Test                                         	Threads	Ops	Med	Pct95	Avg	StdDev	Min	Max	FPS(med)	TotalOps	Scale	[ms/op]
+<<< Calib 1
+[calibration]                                	1	3000	0.203	3.705	0.892	1.316	0.146	6.767	4927.893	3000	1.000
+>>> Calib 1
+<<< Warmup 1
+CircleTests.ser                              	1	50	28.553	41.239	32.568	14.924	26.936	121.588	35.023	50	2.000
+>>> Warmup 1
+<<< Warmup 2
+CircleTests.ser                              	1	100	28.578	29.148	29.451	6.432	27.096	77.911	34.991	100	2.000
+>>> Warmup 2
+CircleTests.ser                              	2	224	16.800	20.534	17.348	1.512	14.155	22.694	59.525	224	2.000
+EllipseTests-fill-false.ser                  	2	24	43.284	50.031	47.679	17.562	41.421	131.048	23.103	24	0.500
+EllipseTests-fill-true.ser                   	2	34	72.364	74.092	72.625	1.107	70.501	76.079	13.819	34	0.286
+LineWidthColorGridTest.ser                   	2	158	30.812	31.151	29.747	1.967	24.703	32.943	32.455	158	1.000
+dc_boulder_2013-13-30-06-13-17.ser           	2	20	47.440	48.020	47.486	0.385	46.374	48.089	21.079	20	1.000
+dc_boulder_2013-13-30-06-13-20.ser           	2	180	21.963	24.628	22.665	1.399	19.810	25.868	45.531	180	2.000
+dc_shp_alllayers_2013-00-30-07-00-43.ser     	2	242	15.710	19.151	15.750	1.276	13.555	20.145	63.653	242	2.000
+dc_shp_alllayers_2013-00-30-07-00-47.ser     	2	20	558.310	561.825	558.307	2.323	554.719	563.185	1.791	20	0.125
+dc_spearfish_2013-11-30-06-11-15.ser         	2	9468	5.039	9.922	5.305	2.482	1.165	14.387	198.441	9468	10.000
+dc_spearfish_2013-11-30-06-11-19.ser         	2	21984	1.376	4.982	2.033	1.427	0.666	8.712	726.757	21984	20.000
+dc_topp:states_2013-11-30-06-11-06.ser       	2	6540	3.673	7.743	3.757	1.926	1.199	10.180	272.239	6540	10.000
+dc_topp:states_2013-11-30-06-11-07.ser       	2	14460	1.012	5.864	2.141	1.880	0.385	9.711	988.316	14460	10.000
+spiralTest-dash-false.ser                    	2	72	54.694	58.021	55.769	1.780	53.498	58.141	18.284	72	0.100
+spiralTest-fill.ser                          	2	76	65.389	68.670	65.697	1.132	64.262	70.486	15.293	76	0.125
+test_z_625k.ser                              	2	64	75.813	78.156	75.953	1.382	74.071	80.281	13.190	64	0.667
+
+TEST results:
+Test                                         	Threads	Ops	Med	Pct95	Avg	StdDev	Min	Max	FPS(med)	TotalOps	Scale	[ms/op]
+CircleTests.ser                              	1	112	28.621	28.984	28.660	0.544	26.937	32.934	34.940	112	2.000
+EllipseTests-fill-false.ser                  	1	34	90.481	95.224	91.350	2.018	89.286	96.344	11.052	34	0.500
+EllipseTests-fill-true.ser                   	1	31	99.451	103.089	100.233	1.497	98.084	104.328	10.055	31	0.286
+LineWidthColorGridTest.ser                   	1	97	38.095	41.653	37.553	2.351	32.189	43.250	26.250	97	1.000
+dc_boulder_2013-13-30-06-13-17.ser           	1	49	64.990	68.743	65.176	1.513	63.034	69.215	15.387	49	1.000
+dc_boulder_2013-13-30-06-13-20.ser           	1	92	33.219	36.031	33.432	1.266	31.621	36.805	30.103	92	2.000
+dc_shp_alllayers_2013-00-30-07-00-43.ser     	1	120	25.572	29.798	26.265	2.239	23.475	37.346	39.105	120	2.000
+dc_shp_alllayers_2013-00-30-07-00-47.ser     	1	10	856.585	863.280	856.880	3.899	851.243	865.445	1.167	10	0.125
+dc_spearfish_2013-11-30-06-11-15.ser         	1	5599	0.539	4.726	1.173	1.401	0.495	8.375	1854.256	5599	10.000
+dc_spearfish_2013-11-30-06-11-19.ser         	1	9033	0.244	4.227	0.727	1.232	0.217	8.051	4096.749	9033	20.000
+dc_topp:states_2013-11-30-06-11-06.ser       	1	3139	1.793	5.835	2.399	1.816	0.519	9.974	557.839	3139	10.000
+dc_topp:states_2013-11-30-06-11-07.ser       	1	5904	0.656	4.825	1.610	1.643	0.387	9.143	1523.619	5904	10.000
+spiralTest-dash-false.ser                    	1	40	78.769	78.892	78.845	0.743	78.246	83.396	12.695	40	0.100
+spiralTest-fill.ser                          	1	37	82.067	85.290	82.597	1.223	80.844	86.015	12.185	37	0.125
+test_z_625k.ser                              	1	32	94.042	96.400	94.294	1.736	91.978	96.455	10.634	32	0.667
+
+Scores:
+Tests	15	15	
+Threads	1	1	
+Med	38.282	38.282	
+Pct95	53.747	53.747	
+FPS	549.069	549.069	
+
+
