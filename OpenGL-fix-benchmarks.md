@@ -1,3 +1,10 @@
+# MapBench Demo
+
+See video: 
+<video width="800" height="426" controls>
+  <source src="http://jmmc.fr/~bourgesl/share/20210118_143100.mp4" type="video/mp4">
+</video>
+
 
 # OpenGL fix - First benchmark
 
